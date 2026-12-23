@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --lego-bg: #F5F7FA;
+    --lego-surface: #FFFFFF;
+    --lego-yellow: #FFCF00;
+    --lego-blue: #006CB7;
+    --lego-red: #D01012;
+    --lego-ink: #1E293B;
+  }
+
+  body {
+    font-family: "Inter", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: var(--lego-bg);
+    color: var(--lego-ink);
+  }
+}
+
+/* Custom sleek scrollbars for workbench panels */
+.lego-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+.lego-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
+.lego-scroll::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 999px;
+}
+.lego-scroll::-webkit-scrollbar-thumb:hover {
+  background: #94A3B8;
+}
+
+/* Studded LEGO-inspired subtle background pattern for the preview canvas */
+.stud-canvas-bg {
+  background-color: #F8FAFC;
+  background-image: radial-gradient(#CBD5E1 1.25px, transparent 1.25px);
+  background-size: 20px 20px;
+}
+
+/* Range slider LEGO styling */
+input[type="range"].lego-range {
+  accent-color: #006CB7;
+}
